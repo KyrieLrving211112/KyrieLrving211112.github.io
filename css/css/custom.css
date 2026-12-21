@@ -1,0 +1,6 @@
+#page-header{
+    background: rgba(245, 245, 245, 0.4) !important;
+}
+#page-header.post-bg::before{
+    background-color: transparent !important;
+}
