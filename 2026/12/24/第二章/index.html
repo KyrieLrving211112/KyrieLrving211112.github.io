@@ -1,0 +1,291 @@
+<!DOCTYPE html><html lang="zh-CN" data-theme="light"><head><meta charset="UTF-8"><meta http-equiv="X-UA-Compatible" content="IE=edge"><meta name="viewport" content="width=device-width, initial-scale=1.0,viewport-fit=cover"><title>第二章 | 往生堂</title><meta name="author" content="堂主小史"><meta name="copyright" content="堂主小史"><meta name="format-detection" content="telephone=no"><meta name="theme-color" content="#ffffff"><meta name="description" content="小史改完代码的第二天，许涛把他叫进了会议室。 白板上还残留着上一轮头脑风暴的痕迹——“用户留存”“付费转化”“沉浸感”“多巴胺”——几个词被红笔圈了又圈，旁边画了个歪歪扭扭的盲盒图标，盒盖上写着“日活十万”。许涛坐在对面，枸杞茶换成了美式咖啡，说明今天心情不太美丽。 “小史啊，你那个两秒动画的方案我看了。”许涛把打印出来的界面截图往桌上一摊，手指点着“跳过动画”按钮，“这个，去掉。” 小史早有心理">
+<meta property="og:type" content="article">
+<meta property="og:title" content="第二章">
+<meta property="og:url" content="http://example.com/2026/12/24/%E7%AC%AC%E4%BA%8C%E7%AB%A0/index.html">
+<meta property="og:site_name" content="往生堂">
+<meta property="og:description" content="小史改完代码的第二天，许涛把他叫进了会议室。 白板上还残留着上一轮头脑风暴的痕迹——“用户留存”“付费转化”“沉浸感”“多巴胺”——几个词被红笔圈了又圈，旁边画了个歪歪扭扭的盲盒图标，盒盖上写着“日活十万”。许涛坐在对面，枸杞茶换成了美式咖啡，说明今天心情不太美丽。 “小史啊，你那个两秒动画的方案我看了。”许涛把打印出来的界面截图往桌上一摊，手指点着“跳过动画”按钮，“这个，去掉。” 小史早有心理">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:image" content="http://example.com/ad.jpg">
+<meta property="article:published_time" content="2026-12-24T11:53:06.565Z">
+<meta property="article:modified_time" content="2026-12-24T11:55:50.895Z">
+<meta property="article:author" content="堂主小史">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:image" content="http://example.com/ad.jpg"><script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "第二章",
+  "url": "http://example.com/2026/12/24/%E7%AC%AC%E4%BA%8C%E7%AB%A0/",
+  "image": "http://example.com/ad.jpg",
+  "datePublished": "2026-12-24T11:53:06.565Z",
+  "dateModified": "2026-12-24T11:55:50.895Z",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "堂主小史",
+      "url": "http://example.com"
+    }
+  ]
+}</script><link rel="shortcut icon" href="/img/touxiang(1).jpg"><link rel="canonical" href="http://example.com/2026/12/24/%E7%AC%AC%E4%BA%8C%E7%AB%A0/index.html"><link rel="preconnect" href="//cdn.jsdelivr.net"/><link rel="preconnect" href="//busuanzi.ibruce.info"/><link rel="stylesheet" href="/css/index.css?v=5.7.3"><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@7.3.1/css/all.min.css"><script>
+    (() => {
+      
+    const saveToLocal = {
+      set: (key, value, ttl) => {
+        try {
+          const data = { value }
+
+          if (ttl != null) {
+            data.expiry = Date.now() + ttl * 86400000
+          }
+
+          localStorage.setItem(key, JSON.stringify(data))
+        } catch (e) {
+          console.error(e)
+        }
+      },
+      get: key => {
+        const itemStr = localStorage.getItem(key)
+        if (!itemStr) return
+
+        try {
+          const data = JSON.parse(itemStr)
+
+          if (data.expiry && Date.now() > data.expiry) {
+            localStorage.removeItem(key)
+            return
+          }
+
+          return data.value
+        } catch {
+          localStorage.removeItem(key)
+        }
+      }
+    }
+
+    const scriptCache = new Map()
+    const cssCache = new Map()
+    window.btf = {
+      saveToLocal,
+      getScript: (url, attr = {}) => {
+        if (scriptCache.has(url)) {
+          return scriptCache.get(url)
+        }
+
+        const promise = new Promise((resolve, reject) => {
+          const script = document.createElement('script')
+
+          script.src = url
+          script.async = true
+
+          for (const key in attr) {
+            script.setAttribute(key, attr[key])
+          }
+
+          script.onload = resolve
+          script.onerror = reject
+
+          document.head.appendChild(script)
+        })
+
+        scriptCache.set(url, promise)
+
+        return promise
+      },
+      getCSS: (url, id) => {
+        if (cssCache.has(url)) {
+          return cssCache.get(url)
+        }
+
+        const promise = new Promise((resolve, reject) => {
+          const link = document.createElement('link')
+
+          link.rel = 'stylesheet'
+          link.href = url
+
+          if (id) {
+            link.id = id
+          }
+
+          link.onload = resolve
+          link.onerror = reject
+
+          document.head.appendChild(link)
+        })
+
+        cssCache.set(url, promise)
+
+        return promise
+      },
+      addGlobalFn: (key, fn, name = false, parent = window) => {
+        if (!false && key.startsWith('pjax')) return
+        const globalFn = parent.globalFn || {}
+        globalFn[key] = globalFn[key] || {}
+        globalFn[key][name || Object.keys(globalFn[key]).length] = fn
+        parent.globalFn = globalFn
+      }
+    }
+  
+      
+      const metaThemeColor = document.querySelector('meta[name="theme-color"]')
+      const activateDarkMode = () => {
+        document.documentElement.dataset.theme = 'dark'
+        if (metaThemeColor !== null) {
+          metaThemeColor.setAttribute('content', '#0d0d0d')
+        }
+      }
+      const activateLightMode = () => {
+        document.documentElement.dataset.theme = 'light'
+        if (metaThemeColor !== null) {
+          metaThemeColor.setAttribute('content', '#ffffff')
+        }
+      }
+
+      btf.activateDarkMode = activateDarkMode
+      btf.activateLightMode = activateLightMode
+
+      const theme = saveToLocal.get('theme')
+    
+          theme === 'dark' ? activateDarkMode() : theme === 'light' ? activateLightMode() : null
+        
+      
+      const asideStatus = saveToLocal.get('aside-status')
+      if (asideStatus !== undefined) {
+        document.documentElement.classList.toggle('hide-aside', asideStatus === 'hide')
+      }
+    
+      
+    const detectApple = () => {
+      if (/iPad|iPhone|iPod|Macintosh/.test(navigator.userAgent)) {
+        document.documentElement.classList.add('apple')
+      }
+    }
+    detectApple()
+  
+    })()
+  </script><script>const GLOBAL_CONFIG = {
+  root: '/',
+  algolia: undefined,
+  localSearch: undefined,
+  translate: undefined,
+  highlight: {"plugin":"highlight.js","highlightCopy":true,"highlightLang":true,"highlightHeightLimit":false,"highlightFullpage":false,"highlightMacStyle":false},
+  copy: {
+    success: '复制成功',
+    error: '复制失败',
+    noSupport: '浏览器不支持'
+  },
+  relativeDate: {
+    homepage: false,
+    post: false
+  },
+  runtime: '',
+  dateSuffix: {
+    just: '刚刚',
+    min: '分钟前',
+    hour: '小时前',
+    day: '天前',
+    month: '个月前'
+  },
+  copyright: undefined,
+  lightbox: 'null',
+  Snackbar: undefined,
+  infinitegrid: {
+    js: 'https://cdn.jsdelivr.net/npm/@egjs/infinitegrid@4.13.1/dist/infinitegrid.min.js',
+    buttonText: '加载更多',
+    errorText: '画廊加载失败'
+  },
+  isPhotoFigcaption: false,
+  islazyloadPlugin: false,
+  isAnchor: false,
+  percent: {
+    toc: true,
+    rightside: false,
+  },
+  autoDarkmode: false
+}</script><script id="config-diff">var GLOBAL_CONFIG_SITE = {
+  title: '第二章',
+  isHighlightShrink: false,
+  isToc: false,
+  pageType: 'post'
+}</script><link rel="stylesheet" href="/css/custom.css"><meta name="generator" content="Hexo 8.1.2"></head><body><div class="bg-animation" id="web_bg" style="background-image: url(/img/hutao.jpg);"></div><div class="post" id="body-wrap"><header class="post-bg" id="page-header" style="background-image: url(/ad.jpg);"><nav id="nav"><span id="blog-info"><a class="nav-site-title" href="/"><span class="site-name">往生堂</span></a><a class="nav-page-title" href="/"><span class="site-name">第二章</span><span class="site-name"><i class="fa-solid fa-circle-arrow-left"></i><span>  返回首页</span></span></a></span><div id="menus"></div></nav><div id="post-info"><h1 class="post-title">第二章<a class="post-edit-link" href="null_posts/第二章.md" title="编辑" target="_blank"><i class="fas fa-pencil-alt"></i></a></h1><div id="post-meta"><div class="meta-firstline"><span class="post-meta-date"><i class="far fa-calendar-alt fa-fw post-meta-icon"></i><span class="post-meta-label">发表于</span><time class="post-meta-date-created" datetime="2026-12-24T11:53:06.565Z" title="发表于 2026-12-24 19:53:06">2026-12-24</time><span class="post-meta-separator">|</span><i class="fas fa-history fa-fw post-meta-icon"></i><span class="post-meta-label">更新于</span><time class="post-meta-date-updated" datetime="2026-12-24T11:55:50.895Z" title="更新于 2026-12-24 19:55:50">2026-12-24</time></span></div><div class="meta-secondline"><span class="post-meta-separator">|</span><span class="post-meta-pv-cv" id="" data-flag-title=""><i class="far fa-eye fa-fw post-meta-icon"></i><span class="post-meta-label">浏览量:</span><span id="busuanzi_value_page_pv"><i class="fa-solid fa-spinner fa-spin"></i></span></span></div></div></div></header><main class="layout" id="content-inner"><div id="post"><article class="container post-content" id="article-container"><p>小史改完代码的第二天，许涛把他叫进了会议室。</p>
+<p>白板上还残留着上一轮头脑风暴的痕迹——“用户留存”“付费转化”“沉浸感”“多巴胺”——几个词被红笔圈了又圈，旁边画了个歪歪扭扭的盲盒图标，盒盖上写着“日活十万”。许涛坐在对面，枸杞茶换成了美式咖啡，说明今天心情不太美丽。</p>
+<p>“小史啊，你那个两秒动画的方案我看了。”许涛把打印出来的界面截图往桌上一摊，手指点着“跳过动画”按钮，“这个，去掉。”</p>
+<p>小史早有心理准备：“许组长，跳过按钮是为了用户体验——”</p>
+<p>“用户体验？”许涛笑了一声，笑得像在听一个笑话，“你知道用户点了跳过之后会发生什么吗？他跳过的是我们的广告位。开箱动画那几秒，是我们唯一能塞进激励视频广告的地方。你给他一个跳过按钮，他就真跳了。跳了，广告曝光没了，eCPM掉了，收入没了。你告诉我，这个损失谁来补？”</p>
+<p>小史张了张嘴，发现自己上一世在ACM组练出来的逻辑推演能力，在这个会议室里完全派不上用场。ACM组讲的是时间复杂度和正确性证明，移动组讲的是“用户不想看也得让他看，还得让他看得开心”。</p>
+<p>“那……折中一下，”小史试图挣扎，“跳过按钮可以保留，但点跳过之后弹一个‘确定放弃本次惊喜吗’的二次确认，这样能拦住一部分用户——”</p>
+<p>许涛眼睛亮了一下：“这个思路有点意思。二次确认弹窗上再放个倒计时，五秒后才能点‘确定放弃’，倒计时期间背景继续播放动画。这样既给了用户选择权，又保证了广告曝光时长。小史，你果然是ACM组出来的，脑子转得快。”</p>
+<p>小史：“…………”</p>
+<p>他忽然意识到，自己刚才那番话，本质上是在帮许涛设计一个更高级的“用户行为漏斗”。他上一世最讨厌的就是这种套路——原神抽卡动画不能跳过，他每次都得盯着那几秒钟的星光看完，看完还得歪。现在他亲手给盲盒App写了一个“伪跳过按钮”，让用户以为自己有选择权，实际上还是在看广告。</p>
+<p>命运这玩意儿，真他妈是个闭环。</p>
+<p>“行，我改。”小史认命了。</p>
+<p>回到工位，赵晓萌凑过来看了一眼他的需求文档，啧啧两声：“许组长让你做二次确认弹窗？这招我熟。我之前待过的一个项目，开屏广告也是这么干的——倒计时五秒，中间放个‘跳过’按钮，但按钮是灰的，点不动。用户以为能跳过，疯狂点，点着点着五秒就过去了。广告曝光拉满，用户还觉得自己赚了。”</p>
+<p>小史看着她：“……学姐，你上一份实习是在哪？”</p>
+<p>“某短视频大厂，做广告SDK的。”赵晓萌一脸坦然，“后来跑路了，因为实在受不了每天给广告位写‘误触优化’——就是让用户明明想点跳过，结果手一抖点到广告上。我写了三个月，良心痛得不行，就辞职了。”</p>
+<p>小史沉默了两秒：“那你现在做盲盒开箱动画，良心不痛吗？”</p>
+<p>“不痛啊，”赵晓萌拧开一瓶肥宅快乐水，咕咚咕咚灌了两口，“因为许组长给的钱多。而且盲盒这东西吧，用户自己愿意开的，又不是我逼他。他开出来‘谢谢参与’骂的是盲盒，又不是骂我。广告SDK那个是真缺德，用户想关个广告都关不掉，那才叫恶心。”</p>
+<p>小史想了想，觉得她说得好像也有道理。盲盒开箱动画再炫酷，用户至少是主动点的“开箱”按钮。他上一世在原神里抽卡，那也是自己管不住手，怪不得别人。</p>
+<p>但紧接着他又想到一个问题：用户主动点开箱，和用户被“再开一次”按钮反复勾引着点开箱，是一回事吗？</p>
+<p>他看了看许涛刚发来的新需求：“‘再开一次’按钮增加呼吸灯特效，点击后弹出‘今日已开箱3次，再开3次必得稀有奖励’的进度提示，进度条走满后强制播放五秒全屏动画，动画期间不可跳过。”</p>
+<p>小史盯着“不可跳过”四个字，后背一阵发凉。</p>
+<p>他上一世在ACM组，最恨的就是“不可跳过”的东西。比赛的时候编译器报错不可跳过，他得一行一行debug；导师催进度不可跳过，他得熬夜赶工。他以为重生了就能逃离“不可跳过”的人生，结果移动组的“不可跳过”比ACM组还狠——ACM组至少报错是真报错，移动组的“不可跳过”是产品经理拍脑袋想出来的。</p>
+<p>“学姐，”小史转过头，“这个‘再开3次必得稀有奖励’的进度条，是不是有点眼熟？”</p>
+<p>赵晓萌看了一眼屏幕：“这不就是原神的大保底机制吗？抽满多少次必出五星。许组长肯定是从哪抄的，但他抄得比较粗糙，原神好歹是真保底，他这个‘稀有奖励’估计就是个头像框，成本五毛钱。”</p>
+<p>小史：“……所以用户开三次盲盒，看三次五秒动画，最后拿到一个五毛钱的头像框？”</p>
+<p>“不然呢？你以为真给你限定款皮肤啊？”赵晓萌笑出了声，“限定款皮肤那是给氪金大佬准备的，普通用户就配拿头像框。许组长说了，这叫‘分层运营’——免费用户拿头像框，付费用户拿皮肤，大家都有光明的未来。”</p>
+<p>小史深吸一口气，打开代码编辑器，开始写“再开一次”按钮的呼吸灯特效。</p>
+<p>写着写着，他忽然想起上一世的一件事。那时候他在ACM组，有一回比赛前夜，他熬夜刷原神的火本，刷到凌晨四点，出了个极品魔女花，激动得在宿舍喊了一嗓子，把室友全吵醒了。第二天比赛，他困得眼皮打架，第一道签到题写了个输入输出格式错误，WA了三次，最后队友看不下去帮他改的。铜奖线差两名，他到现在都记得那个排名。</p>
+<p>如果当时那个火本的掉率不是那么玄学，如果刷圣遗物不用赌词条，如果他没被那个极品魔女花勾得熬夜，他会不会多睡两个小时，比赛的时候多对一道题？</p>
+<p>他盯着屏幕上正在写的呼吸灯代码，忽然问赵晓萌：“学姐，你说，如果一款游戏或者App的奖励机制做得不那么让人上头，用户会不会反而更愿意长期用？”</p>
+<p>赵晓萌愣了一下，肥宅快乐水停在嘴边：“你这个问题……有点哲学啊。我个人的看法是，用户嘴上说讨厌套路，身体却很诚实。你看原神，天天被骂抽卡贵、圣遗物坑，流水照样排前三。为什么？因为用户就吃这一套。你给他们做清淡的，他们反而觉得没意思。”</p>
+<p>“可是被套路多了，用户会跑啊。”</p>
+<p>“会跑一部分，但新用户源源不断。只要拉新成本低于用户终身价值，这个盘子就能一直转。许组长天天算的就是这个账。”赵晓萌放下可乐，难得正经起来，“小史，我知道你ACM组出来的，讲究逻辑正确、算法优雅。但移动组做的是消费产品，消费产品的逻辑不是‘怎样是对的’，是‘怎样是有效的’。有效就是对的。”</p>
+<p>小史没说话。</p>
+<p>他想起许涛在会上说的那句话：“咱们是小公司，没钱买量，没钱做宣发，就靠这个开箱体验留住用户。”这句话翻译过来就是：我们赌的就是用户会上头，用户不上头我们就死。所以我们必须把开箱体验做到极致，做到用户明知道是套路还是忍不住点“再开一次”。</p>
+<p>这不是技术问题，这是生存问题。而生存问题，往往没有优雅的解法。</p>
+<p>小史把呼吸灯特效写完，编译运行，测试机上“再开一次”按钮一闪一闪的，像一颗跳动的心脏。他盯着那颗心脏看了五秒钟，忽然觉得有点恶心。</p>
+<p>他打开需求文档，在“再开一次”按钮旁边加了一行小字注释：“建议增加‘今日开箱次数上限’提示，避免用户过度消费。”</p>
+<p>然后他把这行注释截图发给了许涛。</p>
+<p>三分钟后，许涛回复了一条语音，语气里带着一种“你小子终于开窍了”的欣慰：“小史啊，你这个想法很好！上限提示可以加，但上限设高一点，比如一天最多开五十次，五十次之后弹个‘明天再来’的提示。这样既显得我们有社会责任感，又不影响用户今天开爽。对了，五十次那个提示弹窗的按钮文案写‘好的，明天继续’，别写‘我知道了’，‘明天继续’有期待感。”</p>
+<p>小史看着这条回复，嘴角抽了抽。</p>
+<p>他转头问赵晓萌：“学姐，一天开五十次盲盒，每次看五秒动画，那就是两百五十秒的广告曝光。这还不算二次确认弹窗和‘再开一次’的呼吸灯干扰。用户的手机会不会烧？”</p>
+<p>赵晓萌头也不抬：“烧了换新的，拉动内需，促进消费，许组长说的。”</p>
+<p>“……许组长真说过这句？”</p>
+<p>“我编的。但意思差不多。”</p>
+<p>小史放弃了。</p>
+<p>他按照许涛的要求，把上限提示加了上去，“明天继续”四个字用金色字体，配了个小星星图标。做完之后他盯着界面看了半天，总觉得哪里不对。</p>
+<p>然后他想起来了——他上一世在原神里抽卡，歪了七七之后，屏幕上也会弹出一个提示：“下次抽取必定获得当期五星角色。”那个提示也是金色字体，也配了个小星星图标。</p>
+<p>他当时看到那个提示，心里想的是：“米哈游你等着，我明天继续。”</p>
+<p>现在他亲手给盲盒App写了一个一模一样的提示。</p>
+<p>小史靠在椅背上，望着天花板，忽然笑了。</p>
+<p>赵晓萌瞥了他一眼：“你笑啥？”</p>
+<p>“没什么，”小史说，“就是觉得，命运可能不是给我开了个玩笑，是给我开了个培训班。上一世我在原神里当韭菜，这一世我在盲盒App里当镰刀。韭菜变镰刀，也算是技术转岗了。”</p>
+<p>赵晓萌：“……你这比喻真够别扭的。韭菜和镰刀之间还隔着个菜农呢，许组长才是菜农。”</p>
+<p>“那我是啥？”</p>
+<p>“你是给镰刀磨刀的石匠。”赵晓萌想了想，“不对，你是给镰刀写代码的——镰刀本刀。”</p>
+<p>小史：“…………”</p>
+<p>他决定不再纠结身份认同问题，埋头把当天的需求改完。下班前他最后看了一眼《心动盲盒》的界面：3D盲盒在首页缓缓旋转，呼吸灯一闪一闪，“再开一次”按钮上写着“今日已开3&#x2F;50次”，右上角有个小到几乎看不见的“跳过”按钮，点进去弹出一个倒计时五秒的二次确认弹窗。</p>
+<p>整套流程下来，用户从点开App到看完广告，一共需要：开箱动画两秒、弹窗倒计时五秒、“再开一次”呼吸灯引导三秒、广告曝光五秒。合计十五秒。</p>
+<p>小史算了一下，如果用户一天开五十次，那就是七百五十秒，十二分半钟。十二分半钟的广告曝光，换来一个头像框和一堆“谢谢参与”。</p>
+<p>他把这个数字记在了自己的笔记软件里，标题是“用户时间成本核算”。</p>
+<p>然后他在下面加了一行批注：“上一世我抽胡桃，花了大概三个小时刷火本，最后啥也没刷出来。这一世用户开五十次盲盒，花十二分钟拿个头像框。按时间成本算，我上一世更亏。”</p>
+<p>他合上电脑，准备下班。走到门口的时候，许涛从会议室探出头来：“小史！明天投资人来看Demo，你把开箱动画再调炫一点，金光要那种‘闪瞎眼’的效果，粒子要那种‘糊一脸’的密度。投资人就好这口。”</p>
+<p>小史点了点头，走出公司大门。</p>
+<p>夜风吹过来，他站在路边等公交，忽然想起一件事——他上一世抽胡桃的时候，歪了七七之后，他当场砸了键盘，然后打开米游社发了个帖子：“大保底歪七七，卸载了，再见。”</p>
+<p>结果第二天他又把游戏下回来了。</p>
+<p>“算了，”小史自言自语，“明天把金光调亮一点吧。至少这一世的用户，砸完键盘之后，不会真的卸载。”</p>
+<p>他掏出手机，看了一眼应用商店里《心动盲盒》的预约页面。评论区已经有人留言了：“什么时候上线？看宣传片那个开箱动画好炫酷，想开！”</p>
+<p>小史看着那条评论，想了很久，最后在底下回复了一句：“快上线了，动画很炫，但有跳过按钮。”</p>
+<p>发完之后他愣了一下，意识到自己用的是官方账号。</p>
+<p>三分钟后，许涛发来一条消息：“小史，谁让你在评论区剧透跳过按钮的？删了重发，就说‘动画全面升级，沉浸体验拉满，敬请期待’。”</p>
+<p>小史默默删掉评论，重新发了一条：“动画全面升级，沉浸体验拉满，敬请期待。”</p>
+<p>发完之后他关掉手机，上了公交。</p>
+<p>车上人不多，他找了个靠窗的位置坐下，看着窗外霓虹闪烁。路过一家奶茶店的时候，他看见门口立着个广告牌，上面写着“盲盒奶茶，喝前摇一摇，惊喜在杯底”。</p>
+<p>小史盯着那块广告牌看了三秒钟，然后把头靠在车窗上，闭上了眼睛。</p>
+<p>“这个世界疯了，”他小声说，“或者我疯了。大概率是我疯了。”</p>
+<p>公交车晃晃悠悠地开走了。</p>
+<pre><code>
+</code></pre>
+</article><div class="post-copyright"><div class="post-copyright__author"><span class="post-copyright-meta"><i class="fas fa-circle-user fa-fw"></i>文章作者: </span><span class="post-copyright-info"><a href="http://example.com">堂主小史</a></span></div><div class="post-copyright__type"><span class="post-copyright-meta"><i class="fas fa-square-arrow-up-right fa-fw"></i>文章链接: </span><span class="post-copyright-info"><a href="http://example.com/2026/12/24/%E7%AC%AC%E4%BA%8C%E7%AB%A0/">http://example.com/2026/12/24/%E7%AC%AC%E4%BA%8C%E7%AB%A0/</a></span></div><div class="post-copyright__notice"><span class="post-copyright-meta"><i class="fas fa-circle-exclamation fa-fw"></i>版权声明: </span><span class="post-copyright-info">本博客所有文章除特别声明外，均采用 <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank">CC BY-NC-SA 4.0</a> 许可协议。转载请注明来源 <a href="http://example.com" target="_blank">往生堂</a>！</span></div></div><div class="tag_share"><div class="post-share"><div class="social-share" data-image="/ad.jpg" data-sites="facebook,x,wechat,weibo,qq"></div><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/butterfly-extsrc@1.1.6/sharejs/dist/css/share.min.css" media="print" onload="this.media='all'"><script src="https://cdn.jsdelivr.net/npm/butterfly-extsrc@1.1.6/sharejs/dist/js/social-share.min.js" defer></script></div></div><div class="post-reward"><div class="reward-button"><i class="fas fa-qrcode"></i>赞助</div><div class="reward-main"><ul class="reward-all"><li class="reward-item"><a href="/img/wx.jpg" target="_blank"><img class="post-qr-code-img" src="/img/wx.jpg" alt="wechat"/></a><div class="post-qr-code-desc">wechat</div></li><li class="reward-item"><a href="/img/zfb.jpg" target="_blank"><img class="post-qr-code-img" src="/img/zfb.jpg" alt="alipay"/></a><div class="post-qr-code-desc">alipay</div></li></ul></div></div><nav class="pagination-post" id="pagination"><a class="pagination-related full-width no-desc" href="/2026/12/22/%E7%AC%AC%E4%B8%80%E7%AB%A0/" title="欢迎来到小史的秘密基地"><img class="cover" src="/ad.jpg" onerror="onerror=null;src='/img/404.jpg'" alt="cover of previous post"><div class="info"><div class="info-1"><div class="info-item-1">上一篇</div><div class="info-item-2">欢迎来到小史的秘密基地</div></div></div></a></nav></div><div class="aside-content" id="aside-content"><div class="card-widget card-info text-center"><div class="avatar-img"><img src="/img/touxiang.jpg" onerror="this.onerror=null;this.src='/img/friend_404.gif'" alt="avatar"/></div><div class="author-info-name">堂主小史</div><div class="author-info-description"></div><div class="site-data"><a href="/archives/"><div class="headline">文章</div><div class="length-num">2</div></a><a href="/tags/"><div class="headline">标签</div><div class="length-num">0</div></a><a href="/categories/"><div class="headline">分类</div><div class="length-num">0</div></a></div><a id="card-info-btn" target="_blank" rel="noopener" href="https://github.com/xxxxxx"><i class="fab fa-github"></i><span>Follow Me</span></a></div><div class="card-widget card-announcement"><div class="item-headline"><i class="fas fa-bullhorn fa-shake"></i><span>公告</span></div><div class="announcement_content">This is my Blog</div></div><div class="sticky_layout"><div class="card-widget card-recent-post"><div class="item-headline"><i class="fas fa-history"></i><span>最新文章</span></div><div class="aside-list"><div class="aside-list-item"><a class="thumbnail" href="/2026/12/24/%E7%AC%AC%E4%BA%8C%E7%AB%A0/" title="第二章"><img src="/ad.jpg" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="第二章"/></a><div class="content"><a class="title" href="/2026/12/24/%E7%AC%AC%E4%BA%8C%E7%AB%A0/" title="第二章">第二章</a><time datetime="2026-12-24T11:53:06.565Z" title="发表于 2026-12-24 19:53:06">2026-12-24</time></div></div><div class="aside-list-item"><a class="thumbnail" href="/2026/12/22/%E7%AC%AC%E4%B8%80%E7%AB%A0/" title="欢迎来到小史的秘密基地"><img src="/ad.jpg" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="欢迎来到小史的秘密基地"/></a><div class="content"><a class="title" href="/2026/12/22/%E7%AC%AC%E4%B8%80%E7%AB%A0/" title="欢迎来到小史的秘密基地">欢迎来到小史的秘密基地</a><time datetime="2026-12-21T16:51:15.834Z" title="发表于 2026-12-22 00:51:15">2026-12-22</time></div></div></div></div></div></div></main><footer id="footer"><div class="footer-other"><div class="footer-copyright"><span class="copyright">&copy;&nbsp;2025 - 2026 By 堂主小史</span><span class="framework-info"><span>框架 </span><a target="_blank" rel="noopener" href="https://hexo.io">Hexo 8.1.2</a><span class="footer-separator">|</span><span>主题 </span><a target="_blank" rel="noopener" href="https://github.com/jerryc127/hexo-theme-butterfly">Butterfly 5.7.3</a></span></div></div></footer></div><div id="rightside"><div id="rightside-config-hide"><button id="readmode" type="button" title="阅读模式"><i class="fas fa-book-open"></i></button><button id="darkmode" type="button" title="日间和夜间模式切换"><i class="fas fa-adjust"></i></button><button id="hide-aside-btn" type="button" title="单栏和双栏切换"><i class="fas fa-arrows-alt-h"></i></button></div><div id="rightside-config-show"><button id="rightside-config" type="button" title="设置"><i class="fas fa-cog fa-spin"></i></button><button id="go-up" type="button" title="回到顶部"><span class="scroll-percent"></span><i class="fas fa-arrow-up"></i></button></div></div><div><script src="/js/utils.js?v=5.7.3"></script><script src="/js/main.js?v=5.7.3"></script><div class="js-pjax"></div><canvas class="fireworks" mobile="true"></canvas><script src="https://cdn.jsdelivr.net/npm/butterfly-extsrc@1.1.6/dist/fireworks.min.js"></script><script src="https://cdn.jsdelivr.net/npm/butterfly-extsrc@1.1.6/dist/activate-power-mode.min.js"></script><script>POWERMODE.colorful = true;
+POWERMODE.shake = false;
+POWERMODE.mobile = true;
+document.body.addEventListener('input', POWERMODE);
+</script><script async data-pjax src="//busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script></div></body></html>
