@@ -68,6 +68,17 @@
     
     
     <entry>
+      <title>友情链接</title>
+      <link href="/link/index.html"/>
+      <url>/link/index.html</url>
+      
+        <content type="html"><![CDATA[<p>czy的私人博客：<a href="https://hyggelib-blog.pages.dev">https://hyggelib-blog.pages.dev</a></p><p>为什么喜欢沫雨：<a href="https://11111-beep.github.io/">https://11111-beep.github.io/</a></p><hr>]]></content>
+      
+    </entry>
+    
+    
+    
+    <entry>
       <title>关于</title>
       <link href="/about/index.html"/>
       <url>/about/index.html</url>
@@ -83,18 +94,7 @@
       <link href="/movie/index.html"/>
       <url>/movie/index.html</url>
       
-        <content type="html"><![CDATA[]]></content>
-      
-    </entry>
-    
-    
-    
-    <entry>
-      <title>友情链接</title>
-      <link href="/link/index.html"/>
-      <url>/link/index.html</url>
-      
-        <content type="html"><![CDATA[<p>czy的私人博客：<a href="https://hyggelib-blog.pages.dev">https://hyggelib-blog.pages.dev</a></p><p>为什么喜欢沫雨：<a href="https://11111-beep.github.io/">https://11111-beep.github.io/</a></p><hr>]]></content>
+        <content type="html"><![CDATA[<video controls style="width:60%;display:block;margin:0 auto 20px auto;">  <source src="/img/tafei1.mp4" type="video/mp4"></video><hr>]]></content>
       
     </entry>
     
