@@ -72,18 +72,7 @@
       <link href="/about/index.html"/>
       <url>/about/index.html</url>
       
-        <content type="html"><![CDATA[<p><img src="/img/ad.jpg" alt="XSTX" style="width:30%;display:block;margin:0 auto;"></p><p><strong>神诞日</strong>：2008-10-17<br><strong>爱好：原神</strong>，崩坏:星穹铁道，王者荣耀<br><strong>个人简介</strong>：<br>    湖南工业大学26级最帅男大<br>    全国前10%巅峰游走<br>    湖南省百强刘禅、太乙真人<br>    6+1芙宁娜，6+5银狼，6+1狼尊<br><strong>神的QQ</strong>：983736046<br><strong>原神UID</strong>：219293733<br><strong>崩铁UID</strong>：145703625</p><div style="display:flex;gap:10px;justify-content:center;">  <img src="/img/fnn.jpg" style="width:30%;" alt="芙宁娜">  <img src="/img/yinlang.jpg" style="width:30%;" alt="银狼">  <img src="/img/langzun.jpg" style="width:30%;" alt="狼尊"></div><hr>]]></content>
-      
-    </entry>
-    
-    
-    
-    <entry>
-      <title>友情链接</title>
-      <link href="/link/index.html"/>
-      <url>/link/index.html</url>
-      
-        <content type="html"><![CDATA[<p>czy的私人博客：<a href="https://hyggelib-blog.pages.dev">https://hyggelib-blog.pages.dev</a></p><p>为什么喜欢沫雨：<a href="https://11111-beep.github.io/">https://11111-beep.github.io/</a></p><hr>]]></content>
+        <content type="html"><![CDATA[<p><img src="/img/ad.jpg" alt="XSTX" style="width:25%;display:block;margin:0 auto;"></p><div style="text-align: center;">神诞日：2008-10-17<br>爱好：原神，崩坏:星穹铁道，王者荣耀<br>个人简介：<br>湖南工业大学26级最帅男大<br>全国前10%巅峰游走<br>湖南省百强刘禅、太乙真人<br>6+1芙宁娜，6+5银狼，6+1狼尊<br>神的QQ：983736046<br>原神UID：219293733<br>崩铁UID：145703625</div><div style="display:flex;gap:10px;justify-content:center;">  <img src="/img/fnn.jpg" style="width:30%;" alt="芙宁娜">  <img src="/img/yinlang.jpg" style="width:30%;" alt="银狼">  <img src="/img/langzun.jpg" style="width:30%;" alt="狼尊"></div><hr>]]></content>
       
     </entry>
     
@@ -95,6 +84,17 @@
       <url>/movie/index.html</url>
       
         <content type="html"><![CDATA[]]></content>
+      
+    </entry>
+    
+    
+    
+    <entry>
+      <title>友情链接</title>
+      <link href="/link/index.html"/>
+      <url>/link/index.html</url>
+      
+        <content type="html"><![CDATA[<p>czy的私人博客：<a href="https://hyggelib-blog.pages.dev">https://hyggelib-blog.pages.dev</a></p><p>为什么喜欢沫雨：<a href="https://11111-beep.github.io/">https://11111-beep.github.io/</a></p><hr>]]></content>
       
     </entry>
     
