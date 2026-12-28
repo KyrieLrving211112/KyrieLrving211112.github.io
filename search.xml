@@ -79,11 +79,11 @@
     
     
     <entry>
-      <title>友情链接</title>
-      <link href="/link/index.html"/>
-      <url>/link/index.html</url>
+      <title>电影</title>
+      <link href="/movie/index.html"/>
+      <url>/movie/index.html</url>
       
-        <content type="html"><![CDATA[<p>czy的私人博客：<a href="https://hyggelib-blog.pages.dev">https://hyggelib-blog.pages.dev</a></p><p>为什么喜欢沫雨：<a href="https://11111-beep.github.io/">https://11111-beep.github.io/</a></p><hr>]]></content>
+        <content type="html"><![CDATA[]]></content>
       
     </entry>
     
@@ -101,11 +101,11 @@
     
     
     <entry>
-      <title>电影</title>
-      <link href="/movie/index.html"/>
-      <url>/movie/index.html</url>
+      <title>友情链接</title>
+      <link href="/link/index.html"/>
+      <url>/link/index.html</url>
       
-        <content type="html"><![CDATA[]]></content>
+        <content type="html"><![CDATA[<p>czy的私人博客：<a href="https://hyggelib-blog.pages.dev">https://hyggelib-blog.pages.dev</a></p><p>为什么喜欢沫雨：<a href="https://11111-beep.github.io/">https://11111-beep.github.io/</a></p><hr>]]></content>
       
     </entry>
     
